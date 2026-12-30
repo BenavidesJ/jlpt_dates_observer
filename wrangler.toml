@@ -1,0 +1,13 @@
+name = "aviso-jlpt"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["*/20 * * * *"]
+
+[[kv_namespaces]]
+binding = "ESTADO"
+id = "3ee87d0974c44a0e88315b91e16a06ec"
+
+[observability]
+enabled = true
